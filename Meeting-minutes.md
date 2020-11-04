@@ -1,6 +1,22 @@
 **Moodle - Opencast**
 =====================
 
+
+**Meeting on November 4th**
+
+**Participants**: Daniel Ebbert, Harald Strack, Peter Fricke, Hartmut Trüe, Matthias Neugebauer, Nina Herrmann, Michael Wuttke, Frank (FSU), bbusskamp, Olaf A. Schulte (note-taking)
+
+* Workflow "copy video to course" (https://github.com/Opencast-Moodle/moodle-block_opencast/issues/13) obviously has been successfully deployed by Ulm (Alexander Bias). ssystems (Harald) is interested in using this in order to transfer videos from course to course. Discussion on how this works exactly. ssystems is willing to add a "copy all video" feature to this and contribute this. Cf. https://github.com/Opencast-Moodle/moodle-block_opencast/wiki/Duplication-workflows also.
+* MP4 vs mp4: Discussion on whether one works and the other doesn't. Seems to be a file handling problem the Moodle core.
+* ssystems: Chunk uploader doesn't work with "drag'n'drop", only when selecting videos. Nina ask to open an issue.
+* Matthias: Video links to old videos when creating a new course. While the admin doesn't notice this (having access to old videos as well), students do as they cannot see the videos. Discussion on how to possibly solve this. No definitive answer.
+
+
+
+
+
+
+
 **Meeting on October 7th**
 
 * Kommunikation
