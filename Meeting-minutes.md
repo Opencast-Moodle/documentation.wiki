@@ -2,7 +2,7 @@
 =====================
 
 
-**Meeting on November 4th**
+## **Meeting on November 4th**
 
 **Participants**: Daniel Ebbert, Harald Strack, Peter Fricke, Hartmut Trüe, Matthias Neugebauer, Nina Herrmann, Michael Wuttke, Frank (FSU), bbusskamp, Olaf A. Schulte (note-taking)
 
@@ -13,11 +13,8 @@
 
 
 
-``
 
-
-
-**Meeting on October 7th**
+## **Meeting on October 7th**
 
 * Kommunikation
     * telegram vs. Google groups
