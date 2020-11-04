@@ -1,6 +1,41 @@
 **Moodle - Opencast**
 =====================
 
+**Meeting on October 7th**
+
+* Kommunikation
+    * telegram vs. Google groups
+        * beide behalten
+    * Confluence Wiki
+* umziehen zu github
+* Github Organisation
+* Eigene gründen Opencast - Moodle
+    * Nina sollte Daniel Konrad/TUIlmenau fragen. ob der Umzug ok ist
+    * Permissions für Opencast Akteure einräumen
+    * Readme's vereinheitlichen
+* Veröffentlichung der Plugins in der Moodle-Plugin-Datenbank
+    * bisher sind zwei OC-Plugins dort veröffentlicht
+    * bisher hat sich Tobias Reischmann darum gekümmert 
+    * Repository und Filter sind eher Uni-spezifisch, deswegen wurden sie u.a. nicht für das Moodle Plugin Directory eingereicht
+    * Mehrere Organisations-Accounts als Maintainer hinterlegen
+    * local_chunkuploud ist neu hinzugekommen
+        * der Vorschlag die Funktionalität des chunkupload in den Moodle-Core-Code zu integrieren, wurde schon von Tobias Reischmann eingereicht: https://tracker.moodle.org/browse/CONTRIB-8233
+* Bewerbung auf https://opencast.org/tools wäre möglich
+    * Moderation / Organisation der Treffen
+    * erstmal Daniel bis ggf. die Stelle von educast NRW besetzt ist. 
+         * Jeder ist natürlich frei etwas beizutragen ;) 
+* Updates
+    * Integration des Chunkuploads
+    * Mögliche Integration in den core?
+    * wohl relativ große Änderungen notwendig im Filepicker um im Core als Standard integriert zu werden.
+    * LTI Integration von Episoden/Serien
+* Alex Vorschlag zum Workflow
+    * mit Ergänzung in der README des Blocks: https://github.com/unirz-tu-ilmenau/moodle-block_opencast/commit/8844c93c6ec89606df865854674c08e3fc884f76#diff-04c6e90faac2675aa89e2176d2eec7d8
+    * Entwicklungsplanung
+    * Restore Kurs ergänzt neue IDs in den Links
+    * H5P Interactive Video mit Moodle in Planung - https://tracker.moodle.org/browse/MDL-69258
+    * Dokumentation
+
 **Meeting on August 5th**
 
 **Participants** from Münster (Tobias, Nina, Laura), Ulm (Alex)
