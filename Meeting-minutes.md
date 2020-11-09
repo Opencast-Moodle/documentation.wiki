@@ -7,11 +7,13 @@
 **Participants**: Daniel Ebbert, Harald Strack, Peter Fricke, Hartmut Trüe, Matthias Neugebauer, Nina Herrmann, Michael Wuttke, Frank (FSU), bbusskamp, Olaf A. Schulte (note-taking)
 
 * A feature to **"copy video to other courses"** has been successfully deployed by Ulm (Alexander Bias), but there is no pull request. ssystems (Harald) is interested in using this and will test and provide feedback therefore. Cf. https://github.com/moodleuulm/moodle-block_opencast/commit/f144f66bff94f59e05121d5dc0afc84bcd3c8f9f and https://github.com/Opencast-Moodle/moodle-block_opencast/issues/13.
-* **Duplicate workflow** to transfer videos from course to course has been provided by Daniel Ebbert and will be published in the documentation for the Moodle block. Discussion on how this works exactly as there is a problem with course owners having access rights for old videos when students don't.
+* **Duplicate workflow** to transfer videos from course to course has been provided by Daniel Ebbert and will be published in the documentation for the Moodle block (or already has been: https://github.com/Opencast-Moodle/moodle-block_opencast/wiki/Duplication-workflows). Discussion on how this works exactly as there is a problem with course owners having access rights for old videos when students don't.
 * ssystems is willing to add a "import all videos" feature to this and contribute this. Cf. https://github.com/Opencast-Moodle/moodle-block_opencast/wiki/Duplication-workflows also.
 * **MP4 vs mp4**: Discussion on whether and why one works and the other doesn't. Seems to be a file handling problem the Moodle core, ssystems is looking into this.
-* ssystems: Chunk uploader doesn't work with "drag'n'drop", only when selecting videos. Nina ask to open an issue.
-* Matthias: Video links to old videos when creating a new course. While the admin doesn't notice this (having access to old videos as well), students do as they cannot see the videos. Discussion on how to possibly solve this. No definitive answer.
+* ssystems: **Chunk uploader** doesn't work with "drag'n'drop", only when selecting videos (because of Moodle file picker features). Nina ask to open an issue.
+* **Paella player** Harald raises some issues regarding embedding this due to it being a singleton.
+* Matthias comes back to the **"copy video" / "duplicate videos"** issue: Due to his access rights in earlier/other courses, the admin doesn't encounter acess issues but students do - they cannot see the videos. Discussion on how to possibly solve this (filters?) - no definitive answer.
+
 
 
 
