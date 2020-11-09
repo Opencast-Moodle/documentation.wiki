@@ -13,6 +13,7 @@
 * ssystems: **Chunk uploader** doesn't work with "drag'n'drop", only when selecting videos (because of Moodle file picker features). Nina ask to open an issue.
 * **Paella player** Harald raises some issues regarding embedding this due to it being a singleton.
 * Matthias comes back to the **"copy video" / "duplicate videos"** issue: Due to his access rights in earlier/other courses, the admin doesn't encounter acess issues but students do - they cannot see the videos. Discussion on how to possibly solve this (filters?) - no definitive answer.
+* Question about **dual video in Moodle** and discussion about various settings and checkboxes to make this happen.
 
 
 
