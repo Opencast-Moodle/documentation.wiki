@@ -1,5 +1,20 @@
 **Moodle - Opencast**
 =====================
+## **Meeting on December 2nd 2020**
+
+* H5P Opencast (Farbod)
+  * New development to be able to use Opencast videos in H5P
+  * https://github.com/Opencast-Moodle/moodle-local_och5p
+  * Currently only works with the H5P plugin, not the core implementation
+  * Works by extending the theme.
+* Opencast Studio
+  * There is a "Record video" button
+  * Users access Studio via LTI
+* BBB + Opencast
+  * The BBB moodle plugin does not yet support providing the series to Opencast
+  * https://github.com/blindsidenetworks/moodle-mod_bigbluebuttonbn
+  * More details on BBB and Opencast was presented in the Opencast adopters meeting:
+  * https://recordings.rna1.blindsidenetworks.com/opencast/3cdef0a89e99c065d105b3a90fa2f5575d3cb628-1606315489404/capture/
 
 
 ## **Meeting on November 4th**
