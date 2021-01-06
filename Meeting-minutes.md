@@ -1,5 +1,19 @@
 **Moodle - Opencast**
 =====================
+## **Meeting on 06.01.2021**
+
+* Entwicklung in Münster: Plugin für eine Opencast Aktivität.
+  * Der Paella Player soll im Plugin integriert werden.
+  * Es wird dann kein LTI mehr benötigt.
+  * Es wäre für Nutzer eine einfachere Verwendung von Opencast Videos, da Moodle-typischer.
+  * Nutzung von weiteren Moodle Features, wie z.B. zeitbasierete Freischaltung wäre möglich.
+* Mehrfach Einbindung von Paella Player auf einer Seite
+  * Es wird in Valencia von den Paella Player Entwicklern an dem Problem gearbeitet. Es soll möglich werden den Paella Player auf der gleichen Seite mehrfach einzubinden.
+* Opencast Video Tutorials: https://opencast.org/
+* Opencast Studio
+  * Standard encoding Profile: https://github.com/opencast/opencast/blob/7e18f602bd91a300e88de19d943e90142d867592/etc/encoding/adaptive-streaming-movies.properties#L100-L140
+  * Konfiguration: https://github.com/elan-ev/opencast-studio/blob/master/CONFIGURATION.md
+
 ## **Meeting on December 2nd 2020**
 
 * H5P Opencast (Farbod)
