@@ -1,5 +1,17 @@
 **Moodle - Opencast**
 =====================
+
+## **Meeting on 03.02.2021**
+
+* PR von Alex aus Ulm sollte gemerged werden, um mit dem nächsten Release veröffentlicht zu werden:
+  * https://github.com/Opencast-Moodle/moodle-block_opencast/pull/161
+* In Münster wird ein neues Plugin entwickelt für eine Opencast Aktivität
+  * https://github.com/Opencast-Moodle/moodle-mod_opencast
+  * Es soll die Serie gezeigt werden
+  * Der Paella Player wird mit dem Plugin ausgeliefert.
+  * Ersatz für LTI-Einbindung
+* Wunsch von ssystems: eine OC-Serie anzulegen, wenn der Block angelegt wird, um direkt in OC Videos hochladen zu können
+
 ## **Meeting on 06.01.2021**
 
 * Entwicklung in Münster: Plugin für eine Opencast Aktivität.
