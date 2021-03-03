@@ -6,6 +6,7 @@
 * Michael Wuttke hat sein "assignsubmission_opencast plugin for Moodle" mitgebracht (Heraufladen von Videos im Rahmen eines Assignments), aber angesichts der geringen Zahl der Teilnehmenden verschieben wir die Präsentation auf das nächste Treffen; vgl. https://github.com/msentuerk/opencast.
 * PR von Alex Bias hat noch keinen Reviewer (https://github.com/Opencast-Moodle/moodle-block_opencast/pull/161)
 * Diskussion Releasezyklus der Opencast-Elemente in Moodle (https://github.com/Opencast-Moodle/)
+* Koordination "Integration Zoom-Moodle" mit "Zoom-Opencast" an der ETH
 * Nächstes Treffen ggf. im Rahmen des Opencast summit
 
 ## **Meeting on 03.02.2021**
