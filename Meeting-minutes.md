@@ -1,6 +1,19 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting on 05.05.2021**
+* Vorstellung und Demo der neuen Moodle-Opencast Aktivität (https://github.com/Opencast-Moodle/moodle-mod_opencast)
+  * Keine LTI Konfiguration mehr nötig, nur noch External API Benutzer mit genügend Rechten muss eingerichtet sein
+* Vorstellung der implementierten Block Features für Release v3.11-r1 (Download, Support Email, Nutzungsbedingungen, Workflows)
+* Priorisierung der Issues/Funktionen für den Block soll erstellt werden
+  * Projekt "Roadmap" auf GitHub angelegt
+  * Tamara Gunkel erstellt einen ersten Entwurf
+  * Alle anderen können die Issues über die Reaktion-Funktion raten
+  * Für manche Punkte sollen noch Issues erstellt werden (z.B. Gruppensichtbarkeit funktioniert nicht, E-Mail Benachrichtigung)
+* Opencast-Moodle Organisation auf GitHub sollte "aufgehübscht" werden
+  * Icon hinzufügen
+  * Descriptions für alle Plugins hinzufügen
+
 ## **Meeting on 03.03.2021**
 
 * Michael Wuttke hat sein "assignsubmission_opencast plugin for Moodle" mitgebracht (Heraufladen von Videos im Rahmen eines Assignments), aber angesichts der geringen Zahl der Teilnehmenden verschieben wir die Präsentation auf das nächste Treffen; vgl. https://github.com/msentuerk/opencast.
