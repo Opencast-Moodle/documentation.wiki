@@ -1,6 +1,11 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting on 02.06.2021**
+* Neue Version des Blocks (v3.11-r1) mit einige neuen Funktionen vorgestellt
+* Elan e.V. wird die Import Funktion des Blocks erweitern
+* Anbindung an den Opencast Editor gewünscht von Lehrenden (in Zukunft für neuere Opencast Versionen)
+
 ## **Meeting on 05.05.2021**
 * Vorstellung und Demo der neuen Moodle-Opencast Aktivität (https://github.com/Opencast-Moodle/moodle-mod_opencast)
   * Keine LTI Konfiguration mehr nötig, nur noch External API Benutzer mit genügend Rechten muss eingerichtet sein
