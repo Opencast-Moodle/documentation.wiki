@@ -1,6 +1,25 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting am 07.07.2021**
+* Vorstellung des aktuellen Entwicklungsstands
+  * Neues Release mit Bug Fixes und kleineren Verbesserungen von Alex Bias
+  * Review und Merge von Farbods (elan e.V.) Import PR
+    * Importieren von Serien durch ACL Änderungen anstatt Video Duplizierung
+    * Basiert auf der Architekturänderung, dass mehrere Serien pro Video möglich sind -> Release erst, wenn Feature fertig implementiert
+  * Anstehende Architekturänderungen
+    * Mehrere Opencast Instances können im Tool und Block verwaltet werden
+    * n:m Mapping zwischen Kurs und Serien
+* Feature, dass eine Gruppe beim Upload angelegt wird, wird deprecated werden, weil es nicht funktioniert und wahrscheinlich nicht mehr benutzt wird
+* Moodle Version Dependency von den Plugins werden auf die aktuell supportete Version (3.9) angehoben
+* Gewünschtes Feature: neuer externer Editor von Opencast sollte aus Moodle aufrufbar sein
+* Issue 193: Alex Bias erstellt PR (Mehr Warnings für bessere UX beim Video Import)
+* Ideen für zukünftige Entwicklungen
+  * OAuth integrieren, damit Lehrende auch in der Admin UI die Rechte für ihre Videos bekommen
+  * LMS steuert, wer Videos sehen darf / in OC Studio / Editor / Annotation tool benutzen darf
+    * Verwendung von JWT Token, der von Opencast/CDN überprüft wird
+
+
 ## **Meeting on 02.06.2021**
 * Neue Version des Blocks (v3.11-r1) mit einige neuen Funktionen vorgestellt
 * Elan e.V. wird die Import Funktion des Blocks erweitern
