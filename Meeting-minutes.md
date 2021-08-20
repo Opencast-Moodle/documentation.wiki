@@ -1,6 +1,16 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting am 04.08.2021**
+* Vorstellung von Alex Bias Arbeit an den Notifications für importierte LTI Aktivitäten
+* Vorstellung des aktuellen Entwicklungsstands des Blocks
+  * Großes Release Mitte September
+    * Mehrere Opencast Tenants/Instances
+    * Mehrere Serien pro Kurs
+    * Import von Serien mit ACL Change
+  * Entwicklung größtenteils bereits abgeschlossen und aktuell nur noch testen
+* Verschiebung des September Treffens auf den 08.09.
+
 ## **Meeting am 07.07.2021**
 * Vorstellung des aktuellen Entwicklungsstands
   * Neues Release mit Bug Fixes und kleineren Verbesserungen von Alex Bias
