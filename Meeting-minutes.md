@@ -1,6 +1,27 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting am 06.10.2021**
+* Vorstellung des geplanten Bug-Fix Releases für den Block
+* Diskussion über die Benutzung der Block Funktionen in 3rd Party Plugins
+  * Vorerst Backwards Kompatibilität beibehalten
+  * Langfristig gemeinsame Funktionen in das Tool überführen
+* Statusupdate von Alex Bias über die Notifications für importierte LTI Aktivitäten
+  * Beta wird aktuell an der Uni Ulm getestet
+* Diskussion über das Handhaben von Videos beim Löschen von Kursen
+  * Bisher hat keine Uni ein Löschkonzept
+  * Löschen kann entweder über tool_lifecycle oder den Block gelöst werden
+* Diskussion über nutzerbasierte Serien
+  * Übersichtsseite für Nutzer über alle verwendeten Serien in ihren Kursen gewünscht und ohne viel Aufwand realisierbar
+  * Zentrale Verwaltung von Nutzervideos ist aktuell schwieriger zu realisieren, aber in Zukunft wahrscheinlich einfacher zu lösen, wenn keine read-ACLs mehr verwendet werden
+* Usability der Importmöglichkeiten ist verwirrend
+  * Lehrende sollten den manuellen Import auf der Übersichtsseite verwenden
+  * Die "Import series" Funktion auf der "Manage series" Seite sollte den Admins vorbehalten sein
+* Wunsch, dass LTI Aktivitäten versteckt/gelöscht werden, sobald man im Block die entsprechenden Videos versteckt/löscht
+  * Technisch zwar einfach zu realisieren, aber bringt weitere Abhängigkeiten mit ein
+  * Lieber Wechsel auf die neue Opencast Aktivität und dann Verwaltung der Sichtbarkeit nur noch über die Aktivität
+* Integration von Annotationtool / Editor folgt demnächst
+
 ## **Meeting am 04.08.2021**
 * Vorstellung von Alex Bias Arbeit an den Notifications für importierte LTI Aktivitäten
 * Vorstellung des aktuellen Entwicklungsstands des Blocks
