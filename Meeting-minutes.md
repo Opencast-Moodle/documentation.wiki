@@ -1,6 +1,12 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting am 03.11.2021**
+* Release des Filters & Repository im Moodle Plugin Directory (aktuell noch "waiting for approval")
+* Diskussion über Issue #232
+* Farbod stellt seinen PR zum Opencast Editor vor
+* Download von Videos für Studenten sollte in Aktivität integriert werden
+
 ## **Meeting am 06.10.2021**
 * Vorstellung des geplanten Bug-Fix Releases für den Block
 * Diskussion über die Benutzung der Block Funktionen in 3rd Party Plugins
