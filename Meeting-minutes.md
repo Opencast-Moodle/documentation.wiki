@@ -1,6 +1,33 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting am 02.02.2022**
+* Vorstellung des aktuellen Entwicklungsstands
+  * Integration einer Owner-Rolle für Serien/Videos
+  * Cleanup der Aktivitäten beim Duplication Import wurde umgesetzt
+* Besprechung der notwendigen Änderungen für Opencast 11
+* Michael stellt Ergebnisse eines Accessibility Reviews vor
+
+## **Meeting am 12.01.2022**
+* Vorstellung und Diskussion der globalen Serien/Video-Übersichtsseite
+* Feature Diskussionen
+  * Überprüfung von Opencast 11 Kompatibilität
+  * Überarbeitung der Dokumentation
+  * Aufräumen der Aktivitäten nach Duplication Import (analog zu LTI Import)
+* Diskussion über die Integration von Aufzeichnungsplanungen
+  * Freieingabe sollte nicht möglich sein
+  * Planungen müssen freigegeben werden -> Antragssystem?
+* Diskussion über Best-Practices bei Vorlesungsaufzeichnungen
+
+## **Meeting am 01.12.2021**
+* Vorstellung der Download Option in Aktivitäten für Studenten
+* Vorstellung des Ingest Uploads
+* Diskussion über die Verwendung des Editors und des Uploads von Untertiteln
+* Sammlung von Ideen für die Realisierung des Videouploads durch Studenten
+  * Ändern der Capabilities
+  * Eigener Submission Typ (Überarbeitung von [https://github.com/msentuerk/opencast](https://github.com/msentuerk/opencast))
+* Januar Meeting wird um eine Woche verschoben
+
 ## **Meeting am 03.11.2021**
 * Release des Filters & Repository im Moodle Plugin Directory (aktuell noch "waiting for approval")
 * Diskussion über Issue #232
