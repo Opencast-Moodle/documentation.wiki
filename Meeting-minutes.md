@@ -1,6 +1,12 @@
 **Moodle - Opencast**
 =====================
 
+## **Meeting am 02.03.2022**
+* Vorstellung der neuen Releases
+  * Moodle 4 und Opencast 11 Support
+  * Migration der LTI Settings vom Block zum Tool
+* Diskussion über Audio-only Upload
+
 ## **Meeting am 02.02.2022**
 * Vorstellung des aktuellen Entwicklungsstands
   * Integration einer Owner-Rolle für Serien/Videos
